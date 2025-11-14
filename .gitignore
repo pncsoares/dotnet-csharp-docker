@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# IDE / editor settings
+.vscode/
+.idea/
+
+# Environment files (never commit these)
+.env
+.env.*
+!.env.template
+!.env.*.template
+
+# Build output
+**/bin
+**/obj
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+coverage/
+
+# Temporary files
+tmp/
+*.tmp
+*.swp
+*.swo
